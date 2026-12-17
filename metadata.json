@@ -1,0 +1,11 @@
+{
+  "name": "The Collector's Mansion",
+  "description": "MansionOS desktop interface for exploring the mysteries, archives, security systems, and private papers of Blackwood Manor.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
